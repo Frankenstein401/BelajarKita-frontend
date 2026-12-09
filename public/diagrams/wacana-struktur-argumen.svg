@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" fill="none">
+  <rect width="800" height="420" rx="18" fill="#F4F5F7"/>
+  <rect x="24" y="24" width="752" height="372" rx="14" fill="#FFFFFF" stroke="#111216" stroke-width="2"/>
+  <text x="48" y="64" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="18" font-weight="800" fill="#111216">Peta Anatomi Wacana Ilmiah &amp; Evaluasi Argumen (Literasi SNBT)</text>
+  <text x="48" y="88" font-family="Inter, sans-serif" font-size="13" fill="#52525E">Bedakan pernyataan yang tertulis eksplisit (fakta) dari jembatan logika tersembunyi (asumsi) dan simpulan.</text>
+
+  <!-- Step 1: Fakta -->
+  <rect x="52" y="136" width="196" height="176" rx="14" fill="#F4F5F7" stroke="#111216" stroke-width="2"/>
+  <rect x="68" y="154" width="92" height="26" rx="13" fill="#111216"/>
+  <text x="114" y="171" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">1. FAKTA TEKS</text>
+  <text x="68" y="206" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="15" font-weight="800" fill="#111216">Data Empiris</text>
+  <text x="68" y="232" font-family="Inter, sans-serif" font-size="12.5" fill="#52525E">Angka survei, hasil</text>
+  <text x="68" y="252" font-family="Inter, sans-serif" font-size="12.5" fill="#52525E">observasi, atau kutipan</text>
+  <text x="68" y="272" font-family="Inter, sans-serif" font-size="12.5" fill="#52525E">tersurat di paragraf.</text>
+
+  <!-- Arrow 1 -->
+  <line x1="256" y1="224" x2="294" y2="224" stroke="#111216" stroke-width="2.5"/>
+  <polygon points="294,218 306,224 294,230" fill="#111216"/>
+
+  <!-- Step 2: Asumsi -->
+  <rect x="312" y="136" width="196" height="176" rx="14" fill="#E9D5FF" stroke="#111216" stroke-width="2"/>
+  <rect x="328" y="154" width="104" height="26" rx="13" fill="#7319FF"/>
+  <text x="380" y="171" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">2. ASUMSI</text>
+  <text x="328" y="206" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="15" font-weight="800" fill="#111216">Jembatan Logika</text>
+  <text x="328" y="232" font-family="Inter, sans-serif" font-size="12.5" fill="#111216">Syarat tak tertulis yang</text>
+  <text x="328" y="252" font-family="Inter, sans-serif" font-size="12.5" fill="#111216">harus benar agar klaim</text>
+  <text x="328" y="272" font-family="Inter, sans-serif" font-size="12.5" fill="#111216">penulis tetap valid.</text>
+
+  <!-- Arrow 2 -->
+  <line x1="516" y1="224" x2="546" y2="224" stroke="#111216" stroke-width="2.5"/>
+  <polygon points="546,218 558,224 546,230" fill="#111216"/>
+
+  <!-- Step 3: Inferensi -->
+  <rect x="564" y="136" width="188" height="176" rx="14" fill="#5CF281" stroke="#111216" stroke-width="2"/>
+  <rect x="580" y="154" width="112" height="26" rx="13" fill="#111216"/>
+  <text x="636" y="171" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#5CF281">3. INFERENSI</text>
+  <text x="580" y="206" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="15" font-weight="800" fill="#111216">Simpulan Sah</text>
+  <text x="580" y="232" font-family="Inter, sans-serif" font-size="12.5" fill="#111216">Konsekuensi logis dari</text>
+  <text x="580" y="252" font-family="Inter, sans-serif" font-size="12.5" fill="#111216">fakta teks tanpa</text>
+  <text x="580" y="272" font-family="Inter, sans-serif" font-size="12.5" fill="#111216">melebihi cakupan bukti.</text>
+
+  <text x="400" y="356" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#111216">Cara Memperlemah Argumen: Serang kotak #2 (Asumsi) dengan faktor penyebab alternatif!</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" fill="none">
+  <rect width="800" height="420" rx="18" fill="#F4F5F7"/>
+  <rect x="24" y="24" width="752" height="372" rx="14" fill="#FFFFFF" stroke="#111216" stroke-width="2"/>
+  <text x="48" y="64" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="18" font-weight="800" fill="#111216">Kesebangunan Segitiga Sejajar (DE // BC) &amp; Perbandingan Sisi</text>
+  <text x="48" y="88" font-family="Inter, sans-serif" font-size="13" fill="#52525E">Segitiga kecil ADE sebangun dengan segitiga besar ABC (bukan dibagi langsung ke DB untuk sisi alas DE!).</text>
+
+  <!-- Triangle ABC -->
+  <polygon points="240,124 104,344 412,344" fill="#F4F5F7" stroke="#111216" stroke-width="3"/>
+  <!-- Parallel Segment DE -->
+  <line x1="172" y1="234" x2="326" y2="234" stroke="#7319FF" stroke-width="4"/>
+
+  <!-- Vertex Labels -->
+  <circle cx="240" cy="124" r="5" fill="#111216"/>
+  <text x="240" y="110" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="800" fill="#111216">A</text>
+  <circle cx="172" cy="234" r="5" fill="#7319FF"/>
+  <text x="150" y="238" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="15" font-weight="800" fill="#7319FF">D</text>
+  <circle cx="326" cy="234" r="5" fill="#7319FF"/>
+  <text x="348" y="238" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="15" font-weight="800" fill="#7319FF">E</text>
+  <circle cx="104" cy="344" r="5" fill="#111216"/>
+  <text x="86" y="352" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="800" fill="#111216">B</text>
+  <circle cx="412" cy="344" r="5" fill="#111216"/>
+  <text x="430" y="352" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="800" fill="#111216">C</text>
+
+  <!-- Right Formula Box -->
+  <rect x="468" y="128" width="280" height="224" rx="14" fill="#5CF281" fill-opacity="0.26" stroke="#111216" stroke-width="2"/>
+  <text x="490" y="162" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="15" font-weight="800" fill="#111216">Rumus Perbandingan Sisi:</text>
+  <rect x="490" y="178" width="236" height="52" rx="10" fill="#FFFFFF" stroke="#111216" stroke-width="1.5"/>
+  <text x="608" y="210" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="17" font-weight="800" fill="#111216">AD / AB = AE / AC = DE / BC</text>
+  <text x="490" y="262" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#111216">Ingat: AB = AD + DB</text>
+  <text x="490" y="290" font-family="Inter, sans-serif" font-size="13" fill="#111216">Tripel Pythagoras Wajib Hafal:</text>
+  <text x="490" y="314" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#7319FF">(3,4,5)  (5,12,13)  (8,15,17)  (7,24,25)</text>
+</svg>

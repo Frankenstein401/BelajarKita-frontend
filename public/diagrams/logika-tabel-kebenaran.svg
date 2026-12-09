@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" fill="none">
+  <rect width="800" height="420" rx="18" fill="#F4F5F7"/>
+  <rect x="24" y="24" width="752" height="372" rx="14" fill="#FFFFFF" stroke="#111216" stroke-width="2"/>
+  <text x="48" y="64" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="18" font-weight="800" fill="#111216">Tabel Kebenaran Ekuivalensi Logika Proposisi</text>
+  <text x="48" y="88" font-family="Inter, sans-serif" font-size="13" fill="#52525E">Perhatikan kolom Implikasi (P -&gt; Q) dan Kontraposisi (~Q -&gt; ~P) memiliki nilai kebenaran yang identik.</text>
+
+  <!-- Header Row -->
+  <rect x="48" y="108" width="704" height="42" rx="8" fill="#111216"/>
+  <text x="88" y="134" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">P</text>
+  <text x="168" y="134" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Q</text>
+  <text x="278" y="134" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#5CF281">Implikasi (P -&gt; Q)</text>
+  <text x="414" y="134" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Konvers (Q -&gt; P)</text>
+  <text x="546" y="134" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Invers (~P -&gt; ~Q)</text>
+  <text x="680" y="134" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#5CF281">Kontra (~Q -&gt; ~P)</text>
+
+  <!-- Highlight columns for P->Q and ~Q->~P -->
+  <rect x="214" y="156" width="128" height="176" rx="8" fill="#5CF281" fill-opacity="0.24" stroke="#111216" stroke-width="1.5"/>
+  <rect x="614" y="156" width="132" height="176" rx="8" fill="#5CF281" fill-opacity="0.24" stroke="#111216" stroke-width="1.5"/>
+
+  <!-- Row 1: B B -->
+  <line x1="48" y1="198" x2="752" y2="198" stroke="#E2E8F0"/>
+  <text x="88" y="183" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">B</text>
+  <text x="168" y="183" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">B</text>
+  <text x="278" y="183" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">B</text>
+  <text x="414" y="183" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#52525E">B</text>
+  <text x="546" y="183" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#52525E">B</text>
+  <text x="680" y="183" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">B</text>
+
+  <!-- Row 2: B S -->
+  <line x1="48" y1="242" x2="752" y2="242" stroke="#E2E8F0"/>
+  <text x="88" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">B</text>
+  <text x="168" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">S</text>
+  <text x="278" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#DC2626">S</text>
+  <text x="414" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#52525E">B</text>
+  <text x="546" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#52525E">B</text>
+  <text x="680" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#DC2626">S</text>
+
+  <!-- Row 3: S B -->
+  <line x1="48" y1="286" x2="752" y2="286" stroke="#E2E8F0"/>
+  <text x="88" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">S</text>
+  <text x="168" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">B</text>
+  <text x="278" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">B</text>
+  <text x="414" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#DC2626">S</text>
+  <text x="546" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#DC2626">S</text>
+  <text x="680" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">B</text>
+
+  <!-- Row 4: S S -->
+  <text x="88" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">S</text>
+  <text x="168" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111216">S</text>
+  <text x="278" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">B</text>
+  <text x="414" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#52525E">B</text>
+  <text x="546" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#52525E">B</text>
+  <text x="680" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">B</text>
+
+  <!-- Footer Note -->
+  <rect x="48" y="346" width="704" height="32" rx="8" fill="#E9D5FF"/>
+  <text x="400" y="367" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#111216">Simpulan Wajib: (P -&gt; Q) ekuivalen dengan (~Q -&gt; ~P) dan (~P v Q)</text>
+</svg>

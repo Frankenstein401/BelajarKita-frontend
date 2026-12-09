@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" fill="none">
+  <rect width="800" height="420" rx="18" fill="#F4F5F7"/>
+  <rect x="24" y="24" width="752" height="372" rx="14" fill="#FFFFFF" stroke="#111216" stroke-width="2"/>
+  <text x="48" y="64" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="18" font-weight="800" fill="#111216">Geometri Turunan &amp; Integral: Titik Stasioner f'(x) = 0 dan Luas Kurva</text>
+  <text x="48" y="88" font-family="Inter, sans-serif" font-size="13" fill="#52525E">Turunan pertama memberikan kemiringan garis singgung; integral tentu menghitung luas bertanda di bawah kurva.</text>
+
+  <!-- Shaded Area under curve -->
+  <path d="M180 326 L180 218 Q265 112 350 218 L350 326 Z" fill="#5CF281" fill-opacity="0.38"/>
+
+  <!-- Axes -->
+  <line x1="88" y1="326" x2="500" y2="326" stroke="#111216" stroke-width="2.5"/>
+  <line x1="120" y1="114" x2="120" y2="352" stroke="#111216" stroke-width="2.5"/>
+
+  <!-- Cubic-like Curve -->
+  <path d="M132 296 Q265 40 398 286" stroke="#7319FF" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Horizontal Tangent at Peak -->
+  <line x1="176" y1="165" x2="354" y2="165" stroke="#F472B6" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="265" cy="165" r="7" fill="#111216"/>
+  <text x="265" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="13" font-weight="800" fill="#111216">Puncak Maksimum: f'(c) = 0</text>
+
+  <!-- Bounds a and b -->
+  <line x1="180" y1="218" x2="180" y2="326" stroke="#111216" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="350" y1="218" x2="350" y2="326" stroke="#111216" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="180" y="348" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#111216">x = a</text>
+  <text x="350" y="348" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#111216">x = b</text>
+  <text x="265" y="276" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">Luas = F(b) - F(a)</text>
+
+  <!-- Summary Panel -->
+  <rect x="524" y="128" width="224" height="214" rx="12" fill="#F4F5F7" stroke="#111216" stroke-width="1.8"/>
+  <text x="542" y="160" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="14" font-weight="800" fill="#111216">Kunci Kalkulus Cepat:</text>
+  <text x="542" y="190" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#7319FF">f'(x) &gt; 0 : Fungsi Naik</text>
+  <text x="542" y="214" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#111216">f'(x) = 0 : Stasioner</text>
+  <text x="542" y="238" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#DC2626">f'(x) &lt; 0 : Fungsi Turun</text>
+  <line x1="542" y1="256" x2="730" y2="256" stroke="#CBD5E1"/>
+  <text x="542" y="282" font-family="Inter, sans-serif" font-size="12.5" fill="#111216">Uji Turunan Kedua:</text>
+  <text x="542" y="304" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#111216">f''(c) &lt; 0 -&gt; Maksimum</text>
+  <text x="542" y="324" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#111216">f''(c) &gt; 0 -&gt; Minimum</text>
+</svg>
